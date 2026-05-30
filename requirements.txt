@@ -1,0 +1,5 @@
+numpy
+openai>=1.0.0
+tqdm
+latex2sympy2
+sympy
